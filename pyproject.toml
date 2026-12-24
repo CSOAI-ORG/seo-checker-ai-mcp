@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "seo-checker-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Seo Checker Ai automation via MCP. Includes analyze title, check meta description, validate schema markup. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-seo-checker-ai-mcp = "server:main"
-seo_checker_ai_mcp = "server:main"
+seo-checker-ai-mcp = "seo_checker_ai_mcp.server:main"
+seo_checker_ai_mcp = "seo_checker_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["seo_checker_ai_mcp"]
